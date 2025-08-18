@@ -85,4 +85,7 @@ These insights can assist transport authorities, policy makers, and city planner
 - Designing time-specific safety measures (e.g., morning traffic control)
 
 - Building data-backed strategies to minimize accident risks
+## CONTACT
+EMAIL 11aishwarya00@gmail.com
+
 
