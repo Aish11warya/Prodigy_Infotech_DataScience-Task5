@@ -87,5 +87,6 @@ These insights can assist transport authorities, policy makers, and city planner
 - Building data-backed strategies to minimize accident risks
 ## CONTACT
 EMAIL 11aishwarya00@gmail.com
+Thank you for reviewing my internship task submission!
 
 
