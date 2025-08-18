@@ -39,3 +39,33 @@ The dataset consists of detailed accident records enriched with geographical, en
 
 - Geographic mapping of accident hotspots
 
+## INSIGHTS & ONSERVATION 
+
+### 1. City-Level Insights 
+
+- Miami emerges as the most accident-prone city
+
+- Smaller towns like Star Junction & Stromsburg reported minimal cases
+
+### 2. State-Level Insights 
+
+- California leads in accident frequency
+
+- South Dakota ranks lowest in comparison
+
+### 3. Yearly Variation 
+
+- Accident numbers peaked in 2021
+
+### 4. Severity Patterns 
+
+- Majority belong to severity level 2 (moderate accidents)
+
+### 5. Weather Impact 
+
+- Contrary to expectations, most accidents occurred in clear/fair weather
+
+### 6. Time Dependency 
+
+- High frequency of incidents in morning rush hours
+
