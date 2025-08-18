@@ -1,1 +1,41 @@
 # Prodigy_Infotech_DataScience-Task5
+## INTRODUCTION
+This repository contains my Traffic Accident Data Analytics Project, carried out as part of my internship at Prodigy Infotech. The work focuses on data preprocessing, exploratory data analysis, visualization, and insight generation using a real-world accident dataset.
+
+## PROJECT OBJECTIVE
+The objective of this project is to:
+
+- Examine traffic accident patterns across regions and timelines
+
+- Detect high-risk locations and timeframes
+
+- Investigate the influence of environmental and weather factors on accidents
+
+- Provide data-driven recommendations to strengthen road safety policies
+
+## DATASET INFORMATION
+The dataset consists of detailed accident records enriched with geographical, environmental, and temporal attributes.
+
+## APPROACH & METHODOLOGY
+### 1. Data Cleaning
+
+- Managed missing and inconsistent values
+
+- Normalized formats (dates, locations, weather attributes)
+
+- Converted numerical and categorical data types properly
+
+### 2. Exploratory Data Analysis (EDA)
+
+- Distribution study of accident severity and frequency
+
+- Comparative analysis across cities, states, and years
+
+- Weather and time-based accident impact evaluation
+
+### 3. Visualization
+
+- Created line plots, bar graphs, heatmaps, and distribution charts
+
+- Geographic mapping of accident hotspots
+
