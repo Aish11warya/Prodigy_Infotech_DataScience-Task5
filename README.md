@@ -1,6 +1,7 @@
 # Prodigy_Infotech_DataScience-Task5
 ## INTRODUCTION
 This repository contains my Traffic Accident Data Analytics Project, carried out as part of my internship at Prodigy Infotech. The work focuses on data preprocessing, exploratory data analysis, visualization, and insight generation using a real-world accident dataset.
+![Alt Text]()
 
 ## PROJECT OBJECTIVE
 The objective of this project is to:
