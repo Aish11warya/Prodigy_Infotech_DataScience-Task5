@@ -69,3 +69,20 @@ The dataset consists of detailed accident records enriched with geographical, en
 
 - High frequency of incidents in morning rush hours
 
+## CONCLUSION
+The findings from this study highlight:
+
+- Urban centers and populous states face greater accident risks
+
+- Accidents are not always weather-driven — many happen under normal conditions
+
+- Morning commute hours show a spike in accident counts
+
+These insights can assist transport authorities, policy makers, and city planners in:
+
+- Targeting accident-prone areas for intervention
+
+- Designing time-specific safety measures (e.g., morning traffic control)
+
+- Building data-backed strategies to minimize accident risks
+
